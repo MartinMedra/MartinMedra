@@ -31,7 +31,7 @@
 const martin = {
   role:        "Full-Stack Developer",
   experience:  "2+ años en el ciclo completo (SDLC)",
-  education:   "Ingeniería de Sistemas — Último Semestre 🎓",
+  education:   "Ingeniero de Sistemas 🎓",
   location:    "Cartagena de Indias, Colombia 🇨🇴",
   languages:   ["Español (Nativo)", "English (B2)"],
   specialties: ["REST APIs", "JWT / OAuth", "Agile/Scrum"],
